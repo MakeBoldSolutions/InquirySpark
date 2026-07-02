@@ -49,6 +49,7 @@ jobs:
       with:
         name: test-results-${{ matrix.os }}
         path: '**/TestResults/*.trx'
+        retention-days: 1
         
     - name: Check for build errors (fail on errors only)
       if: failure()
